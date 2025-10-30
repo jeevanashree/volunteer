@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">volunteer</string>
+    <string name="volunteer">Volunteer</string>
+    <string name="organizer">Organizer</string>
+</resources>
